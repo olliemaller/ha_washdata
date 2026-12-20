@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Releases 0.5.4 and earlier are in [CHANGELOG-archive.md](CHANGELOG-archive.md).
 
+## Unreleased
+
+### Fixes
+
+- **A price entity in cents per kWh made every cycle cost 100 times too much** ([#570](https://github.com/3dg1luk43/ha_washdata/issues/570)): a Tibber sensor reading 38.45 ct/kWh was taken as 38.45 per kWh. A price entity whose unit is in cents, pence, öre or rappen (ct, c, ¢, p, öre, rp per kWh) is now divided by 100, for the live price, dynamic pricing and the recorder history. Costs already stored are not changed. Thanks to @Manantra.
+
 ## 0.6.3 - 2026-12-15
 
 [![Donate](https://img.shields.io/badge/Donate-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/3dg1luk43) [![Docs](https://img.shields.io/badge/Docs-Wiki-0969DA?logo=github)](https://github.com/3dg1luk43/ha_washdata/wiki) [![Matrix](https://img.shields.io/badge/Chat-Matrix-0DBD8B?logo=matrix&logoColor=white)](https://matrix.to/#/#washdata:matrix.org) [![Translate](https://img.shields.io/badge/Translate-GitLocalize-5A67D8)](https://gitlocalize.com/repo/10819) [![WashData Store](https://img.shields.io/badge/Programs-WashData%20Store-F28C28)](https://3dg1luk43.github.io/washdata-store/)
